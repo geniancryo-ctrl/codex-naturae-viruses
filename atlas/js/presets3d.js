@@ -359,7 +359,7 @@ export function getSpecimenSplatConfig(bookId, id) {
     const preset = VIRUS_3D[id];
     if (!preset) return null;
     return {
-      url: `./assets/splats/viruses-${id}.spz`,
+      url: `./assets/splats/viruses-${id}.bin`,
       mode: 'divide',
       behavior: 'virus',
       animStyle: preset.animStyle || 'pulse',
@@ -381,7 +381,7 @@ export function getSpecimenSplatConfig(bookId, id) {
     const beh = preset.behavior || 'divider';
     const isSwim = beh === 'swimmer' || beh === 'corkscrew';
     return {
-      url: `./assets/splats/bacteria-${id}.spz`,
+      url: `./assets/splats/bacteria-${id}.bin`,
       mode: isSwim ? 'swim' : 'divide',
       behavior: beh,
       maxCount: isSwim ? undefined : 8,
@@ -405,7 +405,7 @@ export function getSpecimenSplatConfig(bookId, id) {
       preset.c1[2] * 0.55 + preset.c2[2] * 0.45,
     ];
     return {
-      url: `./assets/splats/minerals-${id}.spz`,
+      url: `./assets/splats/minerals-${id}.bin`,
       mode: 'grow',
       behavior: 'crystal',
       growthHabit: preset.growthHabit || 'hexPrism',
