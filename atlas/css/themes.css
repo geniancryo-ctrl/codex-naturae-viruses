@@ -1,0 +1,241 @@
+/* Theme tokens for all five Codex Naturae volumes + Grand Portal */
+
+:root {
+  --font-serif: 'Songti SC', 'Source Han Serif SC', 'Noto Serif SC', 'Noto Serif CJK SC', 'STSong', Georgia, serif;
+  --font-serif-zh: 'Songti SC', 'Source Han Serif SC', 'Noto Serif SC', 'Noto Serif CJK SC', 'STSong', Georgia, serif;
+  --font-sans: 'PingFang SC', 'Noto Sans SC', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Menlo, monospace;
+
+  /* Default portal tokens (warm archival charcoal-obsidian museum hall) */
+  --bg: #080c10;
+  --bg-2: #0f151c;
+  --bg-radial: radial-gradient(circle at 50% 28%, rgba(212, 185, 130, 0.08), transparent 60%);
+  --surface: rgba(18, 24, 31, 0.86);
+  --surface-elevated: rgba(24, 32, 42, 0.94);
+  --surface-glass: rgba(10, 15, 21, 0.72);
+  --border: rgba(240, 232, 214, 0.13);
+  --border-strong: rgba(240, 232, 214, 0.24);
+  --ink: #f2ece0;
+  --ink-muted: rgba(242, 236, 224, 0.64);
+  --ink-dim: rgba(242, 236, 224, 0.42);
+  --accent: #d4b982;
+  --accent-soft: rgba(212, 185, 130, 0.15);
+  --accent-ink: #111519;
+  --accent-2: #7ecdc2;
+  --pill-bg: #efe8d8;
+  --pill-ink: #12171c;
+  --grain-opacity: 0.032;
+  --sunburst: rgba(212, 185, 130, 0.16);
+  --specimen-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  --nav-h: 64px;
+}
+
+/* Vol. I — 零息毒书 · VIROSPHERE (Deep Cryo-EM Midnight Slate, strictly no purple) */
+body[data-theme="viruses"] {
+  --bg: #071019;
+  --bg-2: #0d1d2b;
+  --bg-radial: radial-gradient(ellipse 68% 58% at 50% 52%, rgba(78, 150, 162, 0.16) 0%, rgba(11, 26, 39, 0.35) 55%, transparent 100%);
+  --surface: rgba(11, 24, 36, 0.90);
+  --surface-elevated: rgba(15, 31, 46, 0.96);
+  --surface-glass: rgba(7, 16, 25, 0.78);
+  --border: rgba(201, 216, 222, 0.14);
+  --border-strong: rgba(126, 205, 194, 0.36);
+  --ink: #eef2f4;
+  --ink-muted: rgba(238, 242, 244, 0.62);
+  --ink-dim: rgba(238, 242, 244, 0.38);
+  --accent: #7ecdc2;
+  --accent-soft: rgba(126, 205, 194, 0.14);
+  --accent-ink: #07131a;
+  --accent-2: #c9d8de;
+  --pill-bg: #dff2ef;
+  --pill-ink: #07141d;
+  --sunburst: rgba(126, 205, 194, 0.19);
+  --grain-opacity: 0.032;
+}
+
+/* Vol. II — 原息微书 · PROKARYA (Deep Darkfield Marine-Teal, Ref Image 1 spirit) */
+body[data-theme="bacteria"] {
+  --bg: #071720;
+  --bg-2: #0c2633;
+  --bg-radial: radial-gradient(ellipse 66% 56% at 50% 52%, rgba(62, 146, 140, 0.18) 0%, rgba(9, 34, 46, 0.25) 60%, transparent 100%);
+  --surface: rgba(10, 29, 40, 0.90);
+  --surface-elevated: rgba(13, 38, 52, 0.96);
+  --surface-glass: rgba(7, 23, 32, 0.80);
+  --border: rgba(230, 221, 184, 0.13);
+  --border-strong: rgba(102, 199, 180, 0.38);
+  --ink: #f0eadc;
+  --ink-muted: rgba(240, 234, 220, 0.64);
+  --ink-dim: rgba(240, 234, 220, 0.38);
+  --accent: #66c7b4;
+  --accent-soft: rgba(102, 199, 180, 0.14);
+  --accent-ink: #061820;
+  --accent-2: #e6ddb8;
+  --pill-bg: #dff5ef;
+  --pill-ink: #071820;
+  --sunburst: rgba(102, 199, 180, 0.16);
+  --grain-opacity: 0.028;
+}
+
+/* Vol. III — 晶息矿书 · LITHOLOGICA (Deep Volcanic Obsidian Velvet & Antique Brass, strictly no purple) */
+body[data-theme="minerals"] {
+  --bg: #0e1015;
+  --bg-2: #171a22;
+  --bg-radial: radial-gradient(ellipse 65% 58% at 50% 52%, rgba(214, 190, 138, 0.10) 0%, rgba(20, 26, 30, 0.30) 58%, transparent 100%);
+  --surface: rgba(20, 22, 29, 0.92);
+  --surface-elevated: rgba(27, 30, 39, 0.97);
+  --surface-glass: rgba(14, 16, 21, 0.80);
+  --border: rgba(214, 190, 138, 0.16);
+  --border-strong: rgba(214, 190, 138, 0.42);
+  --ink: #f3ede0;
+  --ink-muted: rgba(243, 237, 224, 0.62);
+  --ink-dim: rgba(243, 237, 224, 0.38);
+  --accent: #d6be8a;
+  --accent-soft: rgba(214, 190, 138, 0.14);
+  --accent-ink: #111318;
+  --accent-2: #89b8a3;
+  --pill-bg: #f1e6cd;
+  --pill-ink: #121419;
+  --sunburst: rgba(214, 190, 138, 0.21);
+  --grain-opacity: 0.036;
+}
+
+/* Vol. IV — 穹息星书 · EXOPLANETAE (Astronomical Obsidian & Celestial Brass + Oxygen Blue) */
+body[data-theme="exoplanets"] {
+  --bg: #070b15;
+  --bg-2: #0d1527;
+  --bg-radial: radial-gradient(ellipse 70% 56% at 50% 50%, rgba(121, 180, 217, 0.10) 0%, rgba(9, 15, 30, 0.35) 55%, transparent 100%);
+  --surface: rgba(11, 17, 32, 0.91);
+  --surface-elevated: rgba(16, 24, 43, 0.97);
+  --surface-glass: rgba(7, 11, 21, 0.78);
+  --border: rgba(240, 236, 225, 0.14);
+  --border-strong: rgba(212, 185, 130, 0.42);
+  --ink: #f0ece1;
+  --ink-muted: rgba(240, 236, 225, 0.64);
+  --ink-dim: rgba(240, 236, 225, 0.38);
+  --accent: #d4b982;
+  --accent-soft: rgba(212, 185, 130, 0.15);
+  --accent-ink: #080d18;
+  --accent-2: #79b4d9;
+  --pill-bg: #ede5d4;
+  --pill-ink: #090e1a;
+  --sunburst: rgba(212, 185, 130, 0.18);
+  --grain-opacity: 0.025;
+}
+
+/* Subtle micro-starlight dust layer for Exoplanets (no grid lines, pure astronomical dust) */
+body[data-theme="exoplanets"]::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(1px 1px at 8% 18%, rgba(255, 250, 240, 0.50), transparent),
+    radial-gradient(1.2px 1.2px at 22% 72%, rgba(200, 225, 255, 0.38), transparent),
+    radial-gradient(1px 1px at 37% 12%, rgba(255, 242, 218, 0.42), transparent),
+    radial-gradient(1px 1px at 51% 88%, rgba(255, 255, 255, 0.36), transparent),
+    radial-gradient(1.3px 1.3px at 66% 24%, rgba(212, 230, 255, 0.44), transparent),
+    radial-gradient(1px 1px at 78% 66%, rgba(255, 244, 216, 0.40), transparent),
+    radial-gradient(1px 1px at 91% 31%, rgba(255, 255, 255, 0.46), transparent),
+    radial-gradient(1px 1px at 14% 44%, rgba(255, 255, 255, 0.28), transparent),
+    radial-gradient(1px 1px at 46% 36%, rgba(255, 248, 226, 0.30), transparent),
+    radial-gradient(1px 1px at 84% 84%, rgba(210, 228, 250, 0.34), transparent);
+  background-size: 460px 420px;
+  opacity: 0.7;
+}
+
+/* Vol. V — 渊息古书 · PALAEOZOICA (Archival Cotton Parchment & Botanical Ink, Ref Image 3 spirit) */
+body[data-theme="early-life"] {
+  --bg: #f4efe4;
+  --bg-2: #ebe3d3;
+  --bg-radial: radial-gradient(circle at 50% 50%, rgba(255, 253, 247, 0.72) 0%, rgba(235, 227, 211, 0.35) 68%, rgba(218, 206, 184, 0.38) 100%);
+  --surface: rgba(250, 246, 237, 0.94);
+  --surface-elevated: rgba(255, 252, 246, 0.98);
+  --surface-glass: rgba(244, 239, 228, 0.84);
+  --border: rgba(28, 42, 36, 0.14);
+  --border-strong: rgba(178, 78, 46, 0.45);
+  --ink: #1c2a24;
+  --ink-muted: rgba(28, 42, 36, 0.68);
+  --ink-dim: rgba(28, 42, 36, 0.44);
+  --accent: #b24e2e;
+  --accent-soft: rgba(178, 78, 46, 0.11);
+  --accent-ink: #faf6ed;
+  --accent-2: #466151;
+  --pill-bg: #1c2a24;
+  --pill-ink: #f4efe4;
+  --sunburst: rgba(138, 114, 72, 0.22);
+  --specimen-shadow: 0 10px 24px rgba(48, 38, 22, 0.14);
+  --grain-opacity: 0.048;
+}
+
+/* Vol. VI — 甲息虫书 · TRILOBITA (Warm Carbonaceous Limestone & Burnished Calcite Amber) */
+body[data-theme="trilobites"] {
+  --bg: #13110e;
+  --bg-2: #1f1b16;
+  --bg-radial: radial-gradient(ellipse 68% 58% at 50% 50%, rgba(214, 164, 94, 0.14) 0%, rgba(44, 34, 24, 0.28) 56%, transparent 100%);
+  --surface: rgba(25, 22, 17, 0.92);
+  --surface-elevated: rgba(34, 29, 22, 0.97);
+  --surface-glass: rgba(19, 17, 14, 0.82);
+  --border: rgba(214, 175, 118, 0.18);
+  --border-strong: rgba(214, 164, 94, 0.46);
+  --ink: #f3ebdc;
+  --ink-muted: rgba(243, 235, 220, 0.66);
+  --ink-dim: rgba(243, 235, 220, 0.42);
+  --accent: #d6a45e;
+  --accent-soft: rgba(214, 164, 94, 0.14);
+  --accent-ink: #17120c;
+  --accent-2: #6ec4ad;
+  --pill-bg: #f1e3c7;
+  --pill-ink: #18130d;
+  --sunburst: rgba(214, 164, 94, 0.17);
+  --specimen-shadow: 0 18px 36px rgba(0, 0, 0, 0.56);
+  --grain-opacity: 0.042;
+}
+
+/* Vol. VII — 螺息沧书 · CEPHALOPODA (Bright Alabaster Nacre Ivory, Pelagic Navy, Aegean Teal & Champagne Brass) */
+body[data-theme="cephalopods"] {
+  --bg: #eef3f6;
+  --bg-2: #e3ecf1;
+  --bg-radial: radial-gradient(ellipse 72% 60% at 50% 42%, rgba(255, 255, 255, 0.96) 0%, rgba(232, 242, 246, 0.72) 55%, rgba(216, 229, 236, 0.58) 100%);
+  --surface: rgba(255, 255, 255, 0.90);
+  --surface-elevated: rgba(255, 255, 255, 0.97);
+  --surface-glass: rgba(245, 249, 252, 0.86);
+  --border: rgba(16, 38, 54, 0.13);
+  --border-strong: rgba(13, 110, 124, 0.42);
+  --ink: #102636;
+  --ink-muted: rgba(16, 38, 54, 0.68);
+  --ink-dim: rgba(16, 38, 54, 0.46);
+  --accent: #0d6e7c;
+  --accent-soft: rgba(13, 110, 124, 0.11);
+  --accent-ink: #ffffff;
+  --accent-2: #b5883b;
+  --pill-bg: #102636;
+  --pill-ink: #f4f8fa;
+  --sunburst: rgba(181, 136, 59, 0.28);
+  --specimen-shadow: 0 14px 32px rgba(16, 38, 54, 0.14);
+  --grain-opacity: 0.022;
+}
+
+/* Vol. VIII — 莹息母书 · MEDUSOZOA (Luxury Deep Sapphire Aquarium, Ice Biolum Cyan & Champagne Gold) */
+body[data-theme="jellyfish"] {
+  --bg: #020b18;
+  --bg-2: #061b34;
+  --bg-radial: radial-gradient(ellipse 84% 62% at 50% 18%, rgba(28, 128, 178, 0.24) 0%, rgba(5, 28, 58, 0.45) 54%, transparent 100%);
+  --surface: rgba(6, 20, 38, 0.90);
+  --surface-elevated: rgba(9, 27, 50, 0.97);
+  --surface-glass: rgba(3, 12, 26, 0.80);
+  --border: rgba(128, 224, 248, 0.16);
+  --border-strong: rgba(86, 224, 245, 0.44);
+  --ink: #eef7fc;
+  --ink-muted: rgba(238, 247, 252, 0.68);
+  --ink-dim: rgba(238, 247, 252, 0.44);
+  --accent: #56e0f5;
+  --accent-soft: rgba(86, 224, 245, 0.14);
+  --accent-ink: #031224;
+  --accent-2: #e4c384;
+  --pill-bg: #daf6fc;
+  --pill-ink: #031224;
+  --sunburst: rgba(86, 224, 245, 0.22);
+  --specimen-shadow: 0 18px 42px rgba(0, 8, 22, 0.68);
+  --grain-opacity: 0.022;
+}
